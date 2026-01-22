@@ -1,0 +1,9 @@
+.cell-pos {
+  color: #22c55e;
+  font-variant-numeric: tabular-nums;
+}
+
+.cell-neg {
+  color: #ef4444;
+  font-variant-numeric: tabular-nums;
+}
